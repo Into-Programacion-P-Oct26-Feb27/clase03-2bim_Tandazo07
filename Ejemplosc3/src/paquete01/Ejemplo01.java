@@ -38,3 +38,4 @@ public class Ejemplo01 {
     }
     
 }
+//En un arreglo bidimensional el ".Length" muestra el numero de filas
